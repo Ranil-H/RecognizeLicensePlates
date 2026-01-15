@@ -1,0 +1,13 @@
+avito-auto-moderation.zip
+dataset_557638_9.txt
+model_with_replace_o0.pt
+model.pt
+numbers_reading_test.zip
+numbers_reading_train.zip
+/avito-auto-moderation
+/numbers_reading_test
+/numbers_reading_train
+plate-reader-resnet18-no-augs.ipynb
+solution.csv
+test_images.csv
+train_images.csv
